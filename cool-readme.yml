@@ -1,0 +1,52 @@
+# Settings: https://github.com/pedrocatalao/github-cool-readme#settings
+user: null
+
+show: [summary, languages, contributions, streaks, about, repos]
+
+count:
+  private: true
+  orgs: true
+
+look:
+  style: classic
+  color: github
+  animations: true
+  background: none
+
+cards:
+  summary:
+    title: null           # small, on the header line
+    ring: github
+  languages:
+    title: Most used languages
+    count: 6
+    hide: [CSS, Shell, JavaScript, Roff, Jupyter Notebook, Dart, Makefile, Dockerfile]
+    repos: {}
+    other: false
+  contributions:
+    title: Notable contributions
+    count: 6              # 3 in view at a time; the rest scroll past in a loop
+    open: true            # open pull requests count too, not only merged ones
+    pin: []               # shown first; pull requests closed without merging never count
+    hide: []
+  weekly:
+    title: Weekly rhythm
+  streaks:
+    title: Streaks
+  about:
+    title: About
+    headline: "Hi, I'm Tiago! 👋" 
+    lines:
+      - "I'm a DevOps Engineer, with a passion for self-hosting and homelabing."
+      - "Follow along as I try to \"finish\" my homelab (spoiler: it'll never be finished), while adding new services, automations, and building little projects along the way."
+    facts:
+      "Based in": "Aveiro, Portugal"
+      "Education": "Master's Degree in Computer Engineering and Telematics"
+  repos:
+    title: Top repos
+    count: 6
+    hide: [Tiagura]
+  downloads:
+    title: Most downloaded
+    count: 6
+    hide: []
